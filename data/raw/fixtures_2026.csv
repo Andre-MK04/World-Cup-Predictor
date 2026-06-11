@@ -1,0 +1,73 @@
+match_id,date,kickoff_local,team_a,team_b,group,tournament,stadium,city,country,neutral,round
+1,2026-06-11,14:00,Mexico,South Africa,A,FIFA World Cup 2026,Mexico City Stadium,Mexico City,Mexico,false,Group stage
+2,2026-06-11,,South Korea,Czechia,A,FIFA World Cup 2026,Estadio Guadalajara,Guadalajara,Mexico,true,Group stage
+3,2026-06-12,,Canada,Bosnia and Herzegovina,B,FIFA World Cup 2026,Toronto Stadium,Toronto,Canada,false,Group stage
+4,2026-06-12,,United States,Paraguay,D,FIFA World Cup 2026,Los Angeles Stadium,Los Angeles,United States,false,Group stage
+5,2026-06-13,,Haiti,Scotland,C,FIFA World Cup 2026,Boston Stadium,Boston,United States,true,Group stage
+6,2026-06-13,,Australia,Turkey,D,FIFA World Cup 2026,BC Place Vancouver,Vancouver,Canada,true,Group stage
+7,2026-06-13,,Brazil,Morocco,C,FIFA World Cup 2026,New York New Jersey Stadium,New York/New Jersey,United States,true,Group stage
+8,2026-06-13,,Qatar,Switzerland,B,FIFA World Cup 2026,San Francisco Bay Area Stadium,San Francisco Bay Area,United States,true,Group stage
+9,2026-06-14,,Cote d'Ivoire,Ecuador,E,FIFA World Cup 2026,Philadelphia Stadium,Philadelphia,United States,true,Group stage
+10,2026-06-14,,Germany,Curacao,E,FIFA World Cup 2026,Houston Stadium,Houston,United States,true,Group stage
+11,2026-06-14,,Netherlands,Japan,F,FIFA World Cup 2026,Dallas Stadium,Dallas,United States,true,Group stage
+12,2026-06-14,,Sweden,Tunisia,F,FIFA World Cup 2026,Estadio Monterrey,Monterrey,Mexico,true,Group stage
+13,2026-06-15,,Saudi Arabia,Uruguay,H,FIFA World Cup 2026,Miami Stadium,Miami,United States,true,Group stage
+14,2026-06-15,,Spain,Cape Verde,H,FIFA World Cup 2026,Atlanta Stadium,Atlanta,United States,true,Group stage
+15,2026-06-15,,Iran,New Zealand,G,FIFA World Cup 2026,Los Angeles Stadium,Los Angeles,United States,true,Group stage
+16,2026-06-15,,Belgium,Egypt,G,FIFA World Cup 2026,Seattle Stadium,Seattle,United States,true,Group stage
+17,2026-06-16,,France,Senegal,I,FIFA World Cup 2026,New York New Jersey Stadium,New York/New Jersey,United States,true,Group stage
+18,2026-06-16,,Iraq,Norway,I,FIFA World Cup 2026,Boston Stadium,Boston,United States,true,Group stage
+19,2026-06-16,,Argentina,Algeria,J,FIFA World Cup 2026,Kansas City Stadium,Kansas City,United States,true,Group stage
+20,2026-06-16,,Austria,Jordan,J,FIFA World Cup 2026,San Francisco Bay Area Stadium,San Francisco Bay Area,United States,true,Group stage
+21,2026-06-17,,Ghana,Panama,L,FIFA World Cup 2026,Toronto Stadium,Toronto,Canada,true,Group stage
+22,2026-06-17,,England,Croatia,L,FIFA World Cup 2026,Dallas Stadium,Dallas,United States,true,Group stage
+23,2026-06-17,,Portugal,Congo DR,K,FIFA World Cup 2026,Houston Stadium,Houston,United States,true,Group stage
+24,2026-06-17,,Uzbekistan,Colombia,K,FIFA World Cup 2026,Mexico City Stadium,Mexico City,Mexico,true,Group stage
+25,2026-06-18,,Czechia,South Africa,A,FIFA World Cup 2026,Atlanta Stadium,Atlanta,United States,true,Group stage
+26,2026-06-18,,Switzerland,Bosnia and Herzegovina,B,FIFA World Cup 2026,Los Angeles Stadium,Los Angeles,United States,true,Group stage
+27,2026-06-18,,Canada,Qatar,B,FIFA World Cup 2026,BC Place Vancouver,Vancouver,Canada,false,Group stage
+28,2026-06-18,20:00,Mexico,South Korea,A,FIFA World Cup 2026,Estadio Guadalajara,Guadalajara,Mexico,false,Group stage
+29,2026-06-19,,Brazil,Haiti,C,FIFA World Cup 2026,Philadelphia Stadium,Philadelphia,United States,true,Group stage
+30,2026-06-19,,Scotland,Morocco,C,FIFA World Cup 2026,Boston Stadium,Boston,United States,true,Group stage
+31,2026-06-19,,Turkey,Paraguay,D,FIFA World Cup 2026,San Francisco Bay Area Stadium,San Francisco Bay Area,United States,true,Group stage
+32,2026-06-19,,United States,Australia,D,FIFA World Cup 2026,Seattle Stadium,Seattle,United States,false,Group stage
+33,2026-06-20,,Germany,Cote d'Ivoire,E,FIFA World Cup 2026,Toronto Stadium,Toronto,Canada,true,Group stage
+34,2026-06-20,,Ecuador,Curacao,E,FIFA World Cup 2026,Kansas City Stadium,Kansas City,United States,true,Group stage
+35,2026-06-20,,Netherlands,Sweden,F,FIFA World Cup 2026,Houston Stadium,Houston,United States,true,Group stage
+36,2026-06-20,,Tunisia,Japan,F,FIFA World Cup 2026,Estadio Monterrey,Monterrey,Mexico,true,Group stage
+37,2026-06-21,,Uruguay,Cape Verde,H,FIFA World Cup 2026,Miami Stadium,Miami,United States,true,Group stage
+38,2026-06-21,,Spain,Saudi Arabia,H,FIFA World Cup 2026,Atlanta Stadium,Atlanta,United States,true,Group stage
+39,2026-06-21,,Belgium,Iran,G,FIFA World Cup 2026,Los Angeles Stadium,Los Angeles,United States,true,Group stage
+40,2026-06-21,,New Zealand,Egypt,G,FIFA World Cup 2026,BC Place Vancouver,Vancouver,Canada,true,Group stage
+41,2026-06-22,,Norway,Senegal,I,FIFA World Cup 2026,New York New Jersey Stadium,New York/New Jersey,United States,true,Group stage
+42,2026-06-22,,France,Iraq,I,FIFA World Cup 2026,Philadelphia Stadium,Philadelphia,United States,true,Group stage
+43,2026-06-22,,Argentina,Austria,J,FIFA World Cup 2026,Dallas Stadium,Dallas,United States,true,Group stage
+44,2026-06-22,,Jordan,Algeria,J,FIFA World Cup 2026,San Francisco Bay Area Stadium,San Francisco Bay Area,United States,true,Group stage
+45,2026-06-23,,England,Ghana,L,FIFA World Cup 2026,Boston Stadium,Boston,United States,true,Group stage
+46,2026-06-23,,Panama,Croatia,L,FIFA World Cup 2026,Toronto Stadium,Toronto,Canada,true,Group stage
+47,2026-06-23,,Portugal,Uzbekistan,K,FIFA World Cup 2026,Houston Stadium,Houston,United States,true,Group stage
+48,2026-06-23,,Colombia,Congo DR,K,FIFA World Cup 2026,Estadio Guadalajara,Guadalajara,Mexico,true,Group stage
+49,2026-06-24,,Scotland,Brazil,C,FIFA World Cup 2026,Miami Stadium,Miami,United States,true,Group stage
+50,2026-06-24,,Morocco,Haiti,C,FIFA World Cup 2026,Atlanta Stadium,Atlanta,United States,true,Group stage
+51,2026-06-24,,Switzerland,Canada,B,FIFA World Cup 2026,BC Place Vancouver,Vancouver,Canada,false,Group stage
+52,2026-06-24,,Bosnia and Herzegovina,Qatar,B,FIFA World Cup 2026,Seattle Stadium,Seattle,United States,true,Group stage
+53,2026-06-24,20:00,Czechia,Mexico,A,FIFA World Cup 2026,Mexico City Stadium,Mexico City,Mexico,false,Group stage
+54,2026-06-24,,South Africa,South Korea,A,FIFA World Cup 2026,Estadio Monterrey,Monterrey,Mexico,true,Group stage
+55,2026-06-25,,Curacao,Cote d'Ivoire,E,FIFA World Cup 2026,Philadelphia Stadium,Philadelphia,United States,true,Group stage
+56,2026-06-25,,Ecuador,Germany,E,FIFA World Cup 2026,New York New Jersey Stadium,New York/New Jersey,United States,true,Group stage
+57,2026-06-25,,Japan,Sweden,F,FIFA World Cup 2026,Dallas Stadium,Dallas,United States,true,Group stage
+58,2026-06-25,,Tunisia,Netherlands,F,FIFA World Cup 2026,Kansas City Stadium,Kansas City,United States,true,Group stage
+59,2026-06-25,,Turkey,United States,D,FIFA World Cup 2026,Los Angeles Stadium,Los Angeles,United States,false,Group stage
+60,2026-06-25,,Paraguay,Australia,D,FIFA World Cup 2026,San Francisco Bay Area Stadium,San Francisco Bay Area,United States,true,Group stage
+61,2026-06-26,,Norway,France,I,FIFA World Cup 2026,Boston Stadium,Boston,United States,true,Group stage
+62,2026-06-26,,Senegal,Iraq,I,FIFA World Cup 2026,Toronto Stadium,Toronto,Canada,true,Group stage
+63,2026-06-26,,Egypt,Iran,G,FIFA World Cup 2026,Seattle Stadium,Seattle,United States,true,Group stage
+64,2026-06-26,,New Zealand,Belgium,G,FIFA World Cup 2026,BC Place Vancouver,Vancouver,Canada,true,Group stage
+65,2026-06-26,,Cape Verde,Saudi Arabia,H,FIFA World Cup 2026,Houston Stadium,Houston,United States,true,Group stage
+66,2026-06-26,,Uruguay,Spain,H,FIFA World Cup 2026,Estadio Guadalajara,Guadalajara,Mexico,true,Group stage
+67,2026-06-27,,Panama,England,L,FIFA World Cup 2026,New York New Jersey Stadium,New York/New Jersey,United States,true,Group stage
+68,2026-06-27,,Croatia,Ghana,L,FIFA World Cup 2026,Philadelphia Stadium,Philadelphia,United States,true,Group stage
+69,2026-06-27,,Algeria,Austria,J,FIFA World Cup 2026,Kansas City Stadium,Kansas City,United States,true,Group stage
+70,2026-06-27,,Jordan,Argentina,J,FIFA World Cup 2026,Dallas Stadium,Dallas,United States,true,Group stage
+71,2026-06-27,,Colombia,Portugal,K,FIFA World Cup 2026,Miami Stadium,Miami,United States,true,Group stage
+72,2026-06-27,,Congo DR,Uzbekistan,K,FIFA World Cup 2026,Atlanta Stadium,Atlanta,United States,true,Group stage

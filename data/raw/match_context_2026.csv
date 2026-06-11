@@ -1,0 +1,2 @@
+match_id,weather_summary,temperature_c,humidity_pct,wind_kph,pitch_type,roof_status,travel_note,last_updated
+1,,,,,natural_grass,open,Host opener in Mexico City,2026-06-11

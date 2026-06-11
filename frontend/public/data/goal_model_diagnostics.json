@@ -1,0 +1,73 @@
+{
+  "expected_goals_team_a_distribution": {
+    "min": 0.2147,
+    "p25": 0.89475,
+    "median": 1.1896499999999999,
+    "p75": 1.595925,
+    "max": 2.212,
+    "std": 0.4445004576516248
+  },
+  "expected_goals_team_b_distribution": {
+    "min": 0.3882,
+    "p25": 0.79065,
+    "median": 1.1141,
+    "p75": 1.4132500000000001,
+    "max": 2.4226,
+    "std": 0.42877471737610023
+  },
+  "average_expected_goals_team_a": 1.2311319444444446,
+  "average_expected_goals_team_b": 1.1326430555555556,
+  "average_expected_total_goals": 2.3637694444444444,
+  "expected_total_goals_std": 0.15343711804531918,
+  "most_common_predicted_scorelines": {
+    "1-0": 27,
+    "0-1": 22,
+    "1-1": 17,
+    "2-0": 3,
+    "0-2": 3
+  },
+  "percentage_1_1_top_scoreline": 0.2361111111111111,
+  "percentage_1_0_top_scoreline": 0.375,
+  "percentage_0_1_top_scoreline": 0.3055555555555556,
+  "percentage_0_0_top_scoreline": 0.0,
+  "average_draw_probability": 0.2517597222222222,
+  "average_over_2_5_probability": 0.4194388888888889,
+  "correlation_expected_total_goals_over_2_5": 0.9995400903440348,
+  "suspicious_favorite_draw_scorelines": [
+    {
+      "code": "favorite_still_gets_draw_top_scoreline",
+      "match_id": 11,
+      "team_a": "Netherlands",
+      "team_b": "Japan",
+      "most_likely_scoreline": "1-1",
+      "p_team_a_win_poisson": 0.2712,
+      "p_draw_poisson": 0.2599,
+      "p_team_b_win_poisson": 0.4689,
+      "over_2_5_probability": 0.469
+    },
+    {
+      "code": "favorite_still_gets_draw_top_scoreline",
+      "match_id": 35,
+      "team_a": "Netherlands",
+      "team_b": "Sweden",
+      "most_likely_scoreline": "1-1",
+      "p_team_a_win_poisson": 0.4756,
+      "p_draw_poisson": 0.2637,
+      "p_team_b_win_poisson": 0.2607,
+      "over_2_5_probability": 0.4478
+    }
+  ],
+  "suspicious_under_over_contradictions": [],
+  "warnings": [
+    {
+      "code": "low_score_topline_collapse",
+      "level": "warning",
+      "share": 0.9166666666666666
+    },
+    {
+      "code": "expected_goals_too_uniform",
+      "level": "warning",
+      "std": 0.15343711804531918
+    }
+  ]
+}

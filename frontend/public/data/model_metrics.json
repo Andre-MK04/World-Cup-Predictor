@@ -1,0 +1,269 @@
+{
+  "model_name": "calibrated_logistic",
+  "accuracy": 0.375,
+  "balanced_accuracy": 0.375,
+  "top_2_accuracy": 0.5,
+  "log_loss": 1.5415610663088164,
+  "brier_score": 0.8900820177691999,
+  "multiclass_brier_score": 0.8900820177691999,
+  "calibration_error": 0.22104615478389122,
+  "calibration": {
+    "status": "sigmoid_calibrated_on_chronological_holdout",
+    "curve": [
+      {
+        "confidence_lower": 0.4,
+        "confidence_upper": 0.6000000000000001,
+        "count": 4,
+        "mean_confidence": 0.5118907682985517,
+        "empirical_accuracy": 0.5
+      },
+      {
+        "confidence_lower": 0.6000000000000001,
+        "confidence_upper": 0.8,
+        "count": 4,
+        "mean_confidence": 0.6617194921429924,
+        "empirical_accuracy": 0.25
+      }
+    ]
+  },
+  "confusion_matrix": {
+    "labels": [
+      "team_a_win",
+      "draw",
+      "team_b_win"
+    ],
+    "matrix": [
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "class_distribution": {
+    "team_a_win": {
+      "actual": 0.5,
+      "predicted": 0.625
+    },
+    "draw": {
+      "actual": 0.5,
+      "predicted": 0.0
+    },
+    "team_b_win": {
+      "actual": 0.0,
+      "predicted": 0.375
+    }
+  },
+  "class_order": [
+    "team_a_win",
+    "draw",
+    "team_b_win"
+  ],
+  "random_baseline_accuracy": 0.3333333333333333,
+  "notes": [
+    "Accuracy alone is not enough for football prediction.",
+    "Probabilistic quality should be judged mainly by log loss, Brier score and calibration."
+  ],
+  "baselines": {
+    "random": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.0986122886681098,
+      "brier_score": 0.6666666666666667,
+      "calibration_error": 0.16666666666666669
+    },
+    "elo": {
+      "accuracy": 0.375,
+      "balanced_accuracy": 0.375,
+      "top_2_accuracy": 0.875,
+      "log_loss": 1.0924664100421007,
+      "brier_score": 0.6731249382883451,
+      "calibration_error": 0.3388942127664756
+    },
+    "fifa": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.158595622691704,
+      "brier_score": 0.7043499999999999,
+      "calibration_error": 0.135
+    },
+    "macro": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.1473084616724343,
+      "brier_score": 0.6976,
+      "calibration_error": 0.14
+    }
+  },
+  "elo_baseline_accuracy": 0.375,
+  "fifa_ranking_baseline_accuracy": 0.5,
+  "bookmaker_odds_baseline_accuracy": null,
+  "model_comparison": [
+    {
+      "model_name": "elo",
+      "accuracy": 0.375,
+      "balanced_accuracy": 0.375,
+      "top_2_accuracy": 0.875,
+      "log_loss": 1.0924664100421007,
+      "brier_score": 0.6731249382883451,
+      "calibration_error": 0.3388942127664756
+    },
+    {
+      "model_name": "random",
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.0986122886681098,
+      "brier_score": 0.6666666666666667,
+      "calibration_error": 0.16666666666666669
+    },
+    {
+      "model_name": "macro",
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.1473084616724343,
+      "brier_score": 0.6976,
+      "calibration_error": 0.14
+    },
+    {
+      "model_name": "fifa",
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.158595622691704,
+      "brier_score": 0.7043499999999999,
+      "calibration_error": 0.135
+    },
+    {
+      "model_name": "calibrated_logistic",
+      "accuracy": 0.375,
+      "balanced_accuracy": 0.375,
+      "top_2_accuracy": 0.5,
+      "log_loss": 1.5415610663088164,
+      "brier_score": 0.8900820177691999,
+      "calibration_error": 0.22104615478389122
+    }
+  ],
+  "train_rows": 28,
+  "base_train_rows": 22,
+  "calibration_rows": 6,
+  "test_rows": 8,
+  "split_date_min_test": "2024-06-24",
+  "model_type": "regularized_multinomial_logistic_regression",
+  "training_date_utc": "2026-06-11T20:52:11.813488+00:00",
+  "feature_columns": [
+    "elo_team_a",
+    "elo_team_b",
+    "elo_diff",
+    "fifa_rank_team_a",
+    "fifa_rank_team_b",
+    "fifa_rank_diff",
+    "fifa_points_team_a",
+    "fifa_points_team_b",
+    "fifa_points_diff",
+    "recent_form_team_a_last_5",
+    "recent_form_team_b_last_5",
+    "recent_form_diff_last_5",
+    "weighted_form_team_a_last_5",
+    "weighted_form_team_b_last_5",
+    "weighted_form_diff_last_5",
+    "recent_form_team_a_last_10",
+    "recent_form_team_b_last_10",
+    "recent_form_diff_last_10",
+    "goals_scored_last_10_team_a",
+    "goals_scored_last_10_team_b",
+    "goals_conceded_last_10_team_a",
+    "goals_conceded_last_10_team_b",
+    "goal_difference_last_10_team_a",
+    "goal_difference_last_10_team_b",
+    "goal_difference_last_10_diff",
+    "goals_for_last_5_team_a",
+    "goals_for_last_5_team_b",
+    "goals_against_last_5_team_a",
+    "goals_against_last_5_team_b",
+    "clean_sheets_last_10_team_a",
+    "clean_sheets_last_10_team_b",
+    "failed_to_score_last_10_team_a",
+    "failed_to_score_last_10_team_b",
+    "win_rate_last_10_team_a",
+    "win_rate_last_10_team_b",
+    "win_rate_last_5_team_a",
+    "win_rate_last_5_team_b",
+    "win_rate_diff_last_5",
+    "draw_rate_last_10_team_a",
+    "draw_rate_last_10_team_b",
+    "draw_rate_last_5_team_a",
+    "draw_rate_last_5_team_b",
+    "loss_rate_last_10_team_a",
+    "loss_rate_last_10_team_b",
+    "loss_rate_last_5_team_a",
+    "loss_rate_last_5_team_b",
+    "loss_rate_diff_last_5",
+    "average_goal_difference_last_10_team_a",
+    "average_goal_difference_last_10_team_b",
+    "h2h_matches_last_5",
+    "h2h_team_a_wins_last_5",
+    "h2h_team_b_wins_last_5",
+    "h2h_draws_last_5",
+    "h2h_points_per_match_team_a_last_5",
+    "h2h_points_per_match_team_b_last_5",
+    "h2h_points_per_match_diff_last_5",
+    "h2h_goal_diff_team_a_last_5",
+    "h2h_last_match_team_a_points",
+    "h2h_last_match_goal_diff_team_a",
+    "tournament_importance",
+    "is_neutral_venue",
+    "home_advantage",
+    "host_country_advantage",
+    "is_host_team_a",
+    "is_host_team_b",
+    "same_continent_match",
+    "travel_distance_if_available",
+    "knockout_match",
+    "group_stage_match",
+    "rest_days_team_a",
+    "rest_days_team_b",
+    "rest_days_diff",
+    "population_diff",
+    "log_population_diff",
+    "area_diff",
+    "population_density_diff",
+    "hdi_diff",
+    "gdp_per_capita_diff",
+    "average_temperature_diff",
+    "same_climate_zone",
+    "squad_market_value_diff",
+    "average_player_value_diff",
+    "top_5_leagues_player_diff",
+    "odds_implied_prob_team_a",
+    "odds_implied_prob_draw",
+    "odds_implied_prob_team_b",
+    "odds_favorite_probability"
+  ],
+  "probability_guardrail": {
+    "floor": 0.03,
+    "draw_floor": 0.16,
+    "ceiling": 0.85,
+    "football_prior": [
+      0.39,
+      0.27,
+      0.34
+    ],
+    "prior_blend_weight": 0.25,
+    "note": "Clipping is a final safety guard against impossible display probabilities, not a replacement for calibration."
+  }
+}

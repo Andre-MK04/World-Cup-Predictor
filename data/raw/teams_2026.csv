@@ -1,0 +1,49 @@
+team,group,confederation,is_host,flag_code,primary_color,secondary_color
+Mexico,A,CONCACAF,true,MEX,#006847,#ce1126
+South Africa,A,CAF,false,RSA,#007a4d,#ffb81c
+South Korea,A,AFC,false,KOR,#c60c30,#003478
+Czechia,A,UEFA,false,CZE,#d7141a,#11457e
+Canada,B,CONCACAF,true,CAN,#ff0000,#ffffff
+Bosnia and Herzegovina,B,UEFA,false,BIH,#002f6c,#fdb913
+Qatar,B,AFC,false,QAT,#8a1538,#ffffff
+Switzerland,B,UEFA,false,SUI,#ff0000,#ffffff
+Brazil,C,CONMEBOL,false,BRA,#009b3a,#ffdf00
+Morocco,C,CAF,false,MAR,#c1272d,#006233
+Haiti,C,CONCACAF,false,HAI,#00209f,#d21034
+Scotland,C,UEFA,false,SCO,#005eb8,#ffffff
+United States,D,CONCACAF,true,USA,#3c3b6e,#b22234
+Paraguay,D,CONMEBOL,false,PAR,#d52b1e,#0038a8
+Australia,D,AFC,false,AUS,#00843d,#ffcd00
+Turkey,D,UEFA,false,TUR,#e30a17,#ffffff
+Germany,E,UEFA,false,GER,#000000,#dd0000
+Curacao,E,CONCACAF,false,CUW,#002b7f,#f9e300
+Cote d'Ivoire,E,CAF,false,CIV,#f77f00,#009e60
+Ecuador,E,CONMEBOL,false,ECU,#ffdd00,#034ea2
+Netherlands,F,UEFA,false,NED,#ff6600,#21468b
+Japan,F,AFC,false,JPN,#bc002d,#ffffff
+Sweden,F,UEFA,false,SWE,#006aa7,#fecc02
+Tunisia,F,CAF,false,TUN,#e70013,#ffffff
+Belgium,G,UEFA,false,BEL,#000000,#fae042
+Egypt,G,CAF,false,EGY,#ce1126,#ffffff
+Iran,G,AFC,false,IRN,#239f40,#da0000
+New Zealand,G,OFC,false,NZL,#000000,#ffffff
+Spain,H,UEFA,false,ESP,#aa151b,#f1bf00
+Cape Verde,H,CAF,false,CPV,#003893,#f7d116
+Saudi Arabia,H,AFC,false,KSA,#006c35,#ffffff
+Uruguay,H,CONMEBOL,false,URU,#0038a8,#ffffff
+France,I,UEFA,false,FRA,#0055a4,#ef4135
+Senegal,I,CAF,false,SEN,#00853f,#fdef42
+Iraq,I,AFC,false,IRQ,#ce1126,#000000
+Norway,I,UEFA,false,NOR,#ba0c2f,#00205b
+Argentina,J,CONMEBOL,false,ARG,#75aadb,#ffffff
+Algeria,J,CAF,false,ALG,#006233,#d21034
+Austria,J,UEFA,false,AUT,#ed2939,#ffffff
+Jordan,J,AFC,false,JOR,#007a3d,#ce1126
+Portugal,K,UEFA,false,POR,#006600,#ff0000
+Congo DR,K,CAF,false,COD,#007fff,#f7d618
+Uzbekistan,K,AFC,false,UZB,#1eb53a,#0099b5
+Colombia,K,CONMEBOL,false,COL,#fcd116,#003893
+England,L,UEFA,false,ENG,#ffffff,#c8102e
+Croatia,L,UEFA,false,CRO,#f00000,#171796
+Ghana,L,CAF,false,GHA,#006b3f,#fcd116
+Panama,L,CONCACAF,false,PAN,#005293,#d21034

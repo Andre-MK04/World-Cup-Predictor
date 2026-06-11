@@ -1,0 +1,110 @@
+{
+  "goal_model": "poisson_regression",
+  "mae_team_a_goals": 0.727549557712547,
+  "mae_team_b_goals": 0.7336717379189521,
+  "mse_team_a_goals": 0.7678355718615453,
+  "mse_team_b_goals": 0.8561206691390755,
+  "poisson_deviance_team_a": 0.8013290845446848,
+  "poisson_deviance_team_b": 1.3383459570038134,
+  "exact_score_accuracy": 0.125,
+  "result_accuracy_from_poisson": 0.375,
+  "draw_recall": 0.0,
+  "draw_precision": 0.0,
+  "draw_calibration": [
+    {
+      "probability_lower": 0.1,
+      "probability_upper": 0.2,
+      "count": 1,
+      "mean_draw_probability": 0.12320874796998665,
+      "actual_draw_rate": 0.0
+    },
+    {
+      "probability_lower": 0.2,
+      "probability_upper": 0.30000000000000004,
+      "count": 7,
+      "mean_draw_probability": 0.24675500185455299,
+      "actual_draw_rate": 0.5714285714285714
+    }
+  ],
+  "average_predicted_draw_probability": 0.2313117201189822,
+  "result_log_loss": 1.0652990506789497,
+  "result_brier_score": 0.6774238855330803,
+  "train_rows": 28,
+  "test_rows": 8,
+  "team_goal_feature_columns": [
+    "team_elo",
+    "opponent_elo",
+    "elo_diff",
+    "team_fifa_rank",
+    "opponent_fifa_rank",
+    "fifa_rank_diff",
+    "team_recent_attack",
+    "opponent_recent_attack",
+    "team_recent_defensive_weakness",
+    "opponent_recent_defensive_weakness",
+    "team_attack_vs_opponent_defense",
+    "opponent_attack_vs_team_defense",
+    "attack_defense_diff",
+    "team_scored_2plus_rate_last_10",
+    "team_scored_3plus_rate_last_10",
+    "team_failed_to_score_rate_last_10",
+    "opponent_clean_sheet_rate_last_10",
+    "opponent_conceded_2plus_rate_last_10",
+    "opponent_conceded_3plus_rate_last_10",
+    "total_goal_environment",
+    "expected_total_goals_recent_form",
+    "is_neutral_venue",
+    "is_host_team",
+    "is_host_opponent",
+    "host_advantage",
+    "tournament_importance",
+    "knockout_match",
+    "group_stage_match",
+    "team_rest_days",
+    "opponent_rest_days",
+    "rest_days_diff"
+  ],
+  "score_matrix_max_goals": 6,
+  "expected_goals_bounds": {
+    "minimum": 0.15,
+    "maximum": 4.5
+  },
+  "score_matrix_warnings": [],
+  "result_model_comparison": [
+    {
+      "model_name": "logistic",
+      "result_accuracy": 0.375,
+      "result_log_loss": 1.3305586586377192,
+      "result_brier_score": 0.8082336513788196,
+      "draw_recall": 0.0,
+      "draw_precision": 0.0,
+      "average_draw_probability": 0.160681502823245
+    },
+    {
+      "model_name": "poisson_goals",
+      "result_accuracy": 0.375,
+      "result_log_loss": 1.0652990506789497,
+      "result_brier_score": 0.6774238855330803,
+      "draw_recall": 0.0,
+      "draw_precision": 0.0,
+      "average_draw_probability": 0.2313117201189822
+    },
+    {
+      "model_name": "ensemble",
+      "result_accuracy": 0.375,
+      "result_log_loss": 1.2062110552293248,
+      "result_brier_score": 0.7402688951025516,
+      "draw_recall": 0.0,
+      "draw_precision": 0.0,
+      "average_draw_probability": 0.1889335897415399
+    }
+  ],
+  "ensemble_selection": {
+    "selected_for_final_predictions": true,
+    "rule": "Use logistic+Poisson ensemble only when validation log loss improves over logistic.",
+    "weights": {
+      "logistic": 0.6,
+      "poisson_goals": 0.4
+    }
+  }
+}

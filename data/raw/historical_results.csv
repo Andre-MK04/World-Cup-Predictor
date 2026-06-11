@@ -1,0 +1,37 @@
+date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
+2022-01-27,United States,Mexico,2,0,FIFA World Cup qualification,Columbus,United States,false
+2022-02-02,Canada,United States,2,0,FIFA World Cup qualification,Hamilton,Canada,false
+2022-03-24,Mexico,Canada,1,1,FIFA World Cup qualification,Mexico City,Mexico,false
+2022-06-01,Japan,Brazil,0,1,Friendly,Tokyo,Japan,false
+2022-06-05,Argentina,Italy,3,0,Friendly,London,England,true
+2022-06-10,France,Germany,1,1,UEFA Nations League,Paris,France,false
+2022-11-22,Mexico,Poland,0,0,FIFA World Cup,Doha,Qatar,true
+2022-11-23,Germany,Japan,1,2,FIFA World Cup,Doha,Qatar,true
+2022-11-26,Argentina,Mexico,2,0,FIFA World Cup,Lusail,Qatar,true
+2022-11-27,Canada,Croatia,1,4,FIFA World Cup,Doha,Qatar,true
+2022-11-28,Brazil,Switzerland,1,0,FIFA World Cup,Doha,Qatar,true
+2022-12-01,Japan,Spain,2,1,FIFA World Cup,Doha,Qatar,true
+2022-12-03,Netherlands,United States,3,1,FIFA World Cup,Al Rayyan,Qatar,true
+2022-12-09,Argentina,Netherlands,2,2,FIFA World Cup,Lusail,Qatar,true
+2022-12-18,Argentina,France,3,3,FIFA World Cup,Lusail,Qatar,true
+2023-03-23,Argentina,Panama,2,0,Friendly,Buenos Aires,Argentina,false
+2023-03-24,Japan,Uruguay,1,1,Friendly,Tokyo,Japan,false
+2023-06-15,United States,Mexico,3,0,CONCACAF Nations League,Las Vegas,United States,true
+2023-06-18,Canada,United States,0,2,CONCACAF Nations League,Las Vegas,United States,true
+2023-09-09,Germany,Japan,1,4,Friendly,Wolfsburg,Germany,false
+2023-10-17,Mexico,Germany,2,2,Friendly,Philadelphia,United States,true
+2023-11-21,Brazil,Argentina,0,1,FIFA World Cup qualification,Rio de Janeiro,Brazil,false
+2024-03-21,United States,Jamaica,3,1,CONCACAF Nations League,Arlington,United States,true
+2024-03-26,Mexico,United States,0,2,CONCACAF Nations League,Arlington,United States,true
+2024-06-08,United States,Colombia,1,5,Friendly,Landover,United States,false
+2024-06-09,Mexico,Brazil,2,3,Friendly,College Station,United States,true
+2024-06-20,Argentina,Canada,2,0,Copa America,Atlanta,United States,true
+2024-06-22,Mexico,Jamaica,1,0,Copa America,Houston,United States,true
+2024-06-24,Brazil,Costa Rica,0,0,Copa America,Inglewood,United States,true
+2024-06-25,France,Poland,1,1,UEFA Euro,Dortmund,Germany,true
+2024-07-09,Argentina,Canada,2,0,Copa America,East Rutherford,United States,true
+2024-07-14,Argentina,Colombia,1,0,Copa America,Miami Gardens,United States,true
+2025-03-20,Canada,Mexico,1,1,Friendly,Vancouver,Canada,false
+2025-03-21,United States,Japan,2,1,Friendly,Austin,United States,false
+2025-06-10,Mexico,South Africa,1,0,Friendly,Los Angeles,United States,true
+2025-06-11,Canada,Japan,0,0,Friendly,Toronto,Canada,false

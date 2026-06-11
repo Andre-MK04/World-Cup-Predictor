@@ -1,0 +1,207 @@
+{
+  "model_name": "elo_form_h2h_fallback",
+  "accuracy": 0.4583333333333333,
+  "balanced_accuracy": 0.3859649122807018,
+  "top_2_accuracy": 0.7708333333333334,
+  "log_loss": 1.0620908289277182,
+  "brier_score": 0.637193814153357,
+  "multiclass_brier_score": 0.637193814153357,
+  "calibration_error": 0.10270675719610921,
+  "calibration": [
+    {
+      "confidence_lower": 0.2,
+      "confidence_upper": 0.4,
+      "count": 17,
+      "mean_confidence": 0.36912352941176474,
+      "empirical_accuracy": 0.29411764705882354
+    },
+    {
+      "confidence_lower": 0.4,
+      "confidence_upper": 0.6000000000000001,
+      "count": 8,
+      "mean_confidence": 0.5503638451345134,
+      "empirical_accuracy": 0.625
+    },
+    {
+      "confidence_lower": 0.6000000000000001,
+      "confidence_upper": 0.8,
+      "count": 23,
+      "mean_confidence": 0.6546841350647543,
+      "empirical_accuracy": 0.5217391304347826
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "team_a_win",
+      "draw",
+      "team_b_win"
+    ],
+    "matrix": [
+      [
+        14,
+        0,
+        5
+      ],
+      [
+        7,
+        0,
+        3
+      ],
+      [
+        11,
+        0,
+        8
+      ]
+    ]
+  },
+  "class_distribution": {
+    "team_a_win": {
+      "actual": 0.3958333333333333,
+      "predicted": 0.6666666666666666
+    },
+    "draw": {
+      "actual": 0.20833333333333334,
+      "predicted": 0.0
+    },
+    "team_b_win": {
+      "actual": 0.3958333333333333,
+      "predicted": 0.3333333333333333
+    }
+  },
+  "class_order": [
+    "team_a_win",
+    "draw",
+    "team_b_win"
+  ],
+  "random_baseline_accuracy": 0.3333333333333333,
+  "notes": [
+    "Accuracy alone is not enough for football prediction.",
+    "Probabilistic quality should be judged mainly by log loss, Brier score and calibration."
+  ],
+  "baselines": {
+    "random": {
+      "accuracy": 0.3958333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "top_2_accuracy": 0.6041666666666666,
+      "log_loss": 1.0986122886681098,
+      "brier_score": 0.6666666666666669,
+      "calibration_error": 0.0625
+    },
+    "elo": {
+      "accuracy": 0.4583333333333333,
+      "balanced_accuracy": 0.3859649122807018,
+      "top_2_accuracy": 0.7708333333333334,
+      "log_loss": 1.062092008512332,
+      "brier_score": 0.637192570066772,
+      "calibration_error": 0.10271617918738622
+    }
+  },
+  "elo_baseline_accuracy": 0.4583333333333333,
+  "fifa_ranking_baseline_accuracy": null,
+  "bookmaker_odds_baseline_accuracy": null,
+  "backtest_name": "FIFA World Cup 2022 group-stage pre-tournament backtest",
+  "cutoff_date": "2022-11-20",
+  "matches_evaluated": 48,
+  "opening_fixtures_evaluated": 16,
+  "pre_tournament_historical_rows": 6,
+  "model_note": "Skipped logistic training because the local sample has fewer than 10 pre-tournament historical matches. Add the full martj42 historical results CSV for a stronger 2022 backtest.",
+  "leakage_rule": "Predictions use only historical matches dated before the first 2022 World Cup fixture. Actual 2022 results are joined only after prediction for evaluation.",
+  "opening_fixture_metrics": {
+    "accuracy": 0.4375,
+    "balanced_accuracy": 0.36904761904761907,
+    "top_2_accuracy": 0.6875,
+    "log_loss": 1.1345394053084386,
+    "brier_score": 0.6874946213152294,
+    "calibration_error": 0.13774097472247224,
+    "confusion_matrix": {
+      "labels": [
+        "team_a_win",
+        "draw",
+        "team_b_win"
+      ],
+      "matrix": [
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "class_distribution": {
+      "team_a_win": {
+        "actual": 0.4375,
+        "predicted": 0.75
+      },
+      "draw": {
+        "actual": 0.3125,
+        "predicted": 0.0
+      },
+      "team_b_win": {
+        "actual": 0.25,
+        "predicted": 0.25
+      }
+    }
+  },
+  "data_limitations": [
+    "The included local historical dataset is a small sample, not the full martj42 dataset.",
+    "Many 2022 teams have neutral/default Elo or macro values unless richer raw CSVs are added.",
+    "Use log loss, Brier score, calibration, and top-2 accuracy alongside raw accuracy."
+  ],
+  "group_stage_simulation": {
+    "simulations": 10000,
+    "qualification_projection_accuracy": 0.65625,
+    "group_winner_projection_accuracy": 0.5,
+    "projected_group_winners": [
+      {
+        "group": "A",
+        "country": "Netherlands",
+        "prob_win_group": 0.6459
+      },
+      {
+        "group": "B",
+        "country": "United States",
+        "prob_win_group": 0.572
+      },
+      {
+        "group": "C",
+        "country": "Argentina",
+        "prob_win_group": 0.6397
+      },
+      {
+        "group": "D",
+        "country": "France",
+        "prob_win_group": 0.6721
+      },
+      {
+        "group": "E",
+        "country": "Spain",
+        "prob_win_group": 0.3706
+      },
+      {
+        "group": "F",
+        "country": "Croatia",
+        "prob_win_group": 0.4766
+      },
+      {
+        "group": "G",
+        "country": "Brazil",
+        "prob_win_group": 0.6702
+      },
+      {
+        "group": "H",
+        "country": "Uruguay",
+        "prob_win_group": 0.6018
+      }
+    ]
+  }
+}

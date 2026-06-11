@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(0, 168, 107, 0.24), transparent 28%),
+    radial-gradient(circle at 82% 0%, rgba(255, 49, 88, 0.18), transparent 26%),
+    radial-gradient(circle at 70% 95%, rgba(47, 124, 255, 0.22), transparent 28%),
+    #07101f;
+  color: #f8fbff;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.glass {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.055));
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.glow-border {
+  position: relative;
+}
+
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(120deg, rgba(0, 168, 107, 0.7), rgba(255, 209, 102, 0.65), rgba(47, 124, 255, 0.7), rgba(255, 49, 88, 0.65));
+  opacity: 0.35;
+  filter: blur(12px);
+  transition: opacity 180ms ease;
+}
+
+.glow-border:hover::before {
+  opacity: 0.75;
+}
+
+.tab-button {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.tab-button-active {
+  border-color: rgba(255, 209, 102, 0.65);
+  background: rgba(255, 209, 102, 0.16);
+  color: #fff2b0;
+}

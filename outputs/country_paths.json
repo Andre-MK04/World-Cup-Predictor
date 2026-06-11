@@ -1,0 +1,2546 @@
+{
+  "Algeria": {
+    "prob_win_world_cup": 0.0189,
+    "prob_reach_final": 0.0383,
+    "prob_reach_semifinal": 0.0746,
+    "prob_reach_quarterfinal": 0.1548,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Argentina",
+          "Austria",
+          "Jordan"
+        ],
+        "expected_points": 3.4868,
+        "prob_advance": 0.6189
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0204,
+        "prob_reach_stage": 0.6189,
+        "prob_win_stage": 0.4889319760866052
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0113,
+        "prob_reach_stage": 0.3026,
+        "prob_win_stage": 0.511566424322538
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0066,
+        "prob_reach_stage": 0.1548,
+        "prob_win_stage": 0.4819121447028424
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0033,
+        "prob_reach_stage": 0.0746,
+        "prob_win_stage": 0.5134048257372654
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0023,
+        "prob_reach_stage": 0.0383,
+        "prob_win_stage": 0.49347258485639683
+      }
+    ]
+  },
+  "Argentina": {
+    "prob_win_world_cup": 0.0339,
+    "prob_reach_final": 0.0695,
+    "prob_reach_semifinal": 0.1316,
+    "prob_reach_quarterfinal": 0.2582,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Algeria",
+          "Austria",
+          "Jordan"
+        ],
+        "expected_points": 7.0845,
+        "prob_advance": 0.9835
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0319,
+        "prob_reach_stage": 0.9835,
+        "prob_win_stage": 0.5101169293340112
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.017,
+        "prob_reach_stage": 0.5017,
+        "prob_win_stage": 0.5146501893561889
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0091,
+        "prob_reach_stage": 0.2582,
+        "prob_win_stage": 0.5096824167312162
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0047,
+        "prob_reach_stage": 0.1316,
+        "prob_win_stage": 0.528115501519757
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0032,
+        "prob_reach_stage": 0.0695,
+        "prob_win_stage": 0.4877697841726618
+      }
+    ]
+  },
+  "Australia": {
+    "prob_win_world_cup": 0.0202,
+    "prob_reach_final": 0.039,
+    "prob_reach_semifinal": 0.078,
+    "prob_reach_quarterfinal": 0.153,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Paraguay",
+          "Turkey",
+          "United States"
+        ],
+        "expected_points": 3.7525,
+        "prob_advance": 0.6225
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0228,
+        "prob_reach_stage": 0.6225,
+        "prob_win_stage": 0.4920481927710843
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0114,
+        "prob_reach_stage": 0.3063,
+        "prob_win_stage": 0.4995102840352595
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0062,
+        "prob_reach_stage": 0.153,
+        "prob_win_stage": 0.5098039215686274
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0032,
+        "prob_reach_stage": 0.078,
+        "prob_win_stage": 0.5
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Japan",
+        "probability_of_facing_opponent": 0.0015,
+        "prob_reach_stage": 0.039,
+        "prob_win_stage": 0.5179487179487179
+      }
+    ]
+  },
+  "Austria": {
+    "prob_win_world_cup": 0.0236,
+    "prob_reach_final": 0.0448,
+    "prob_reach_semifinal": 0.0942,
+    "prob_reach_quarterfinal": 0.1958,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Algeria",
+          "Argentina",
+          "Jordan"
+        ],
+        "expected_points": 4.5266,
+        "prob_advance": 0.799
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0261,
+        "prob_reach_stage": 0.799,
+        "prob_win_stage": 0.5040050062578223
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0149,
+        "prob_reach_stage": 0.4027,
+        "prob_win_stage": 0.4862180283089148
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0079,
+        "prob_reach_stage": 0.1958,
+        "prob_win_stage": 0.4811031664964249
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0044,
+        "prob_reach_stage": 0.0942,
+        "prob_win_stage": 0.4755838641188959
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0025,
+        "prob_reach_stage": 0.0448,
+        "prob_win_stage": 0.5267857142857143
+      }
+    ]
+  },
+  "Belgium": {
+    "prob_win_world_cup": 0.0309,
+    "prob_reach_final": 0.0614,
+    "prob_reach_semifinal": 0.1223,
+    "prob_reach_quarterfinal": 0.2417,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Egypt",
+          "Iran",
+          "New Zealand"
+        ],
+        "expected_points": 6.148,
+        "prob_advance": 0.9435
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0295,
+        "prob_reach_stage": 0.9435,
+        "prob_win_stage": 0.5092739798622151
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.017,
+        "prob_reach_stage": 0.4805,
+        "prob_win_stage": 0.5030176899063475
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0088,
+        "prob_reach_stage": 0.2417,
+        "prob_win_stage": 0.5059991725279273
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0057,
+        "prob_reach_stage": 0.1223,
+        "prob_win_stage": 0.5020441537203598
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0032,
+        "prob_reach_stage": 0.0614,
+        "prob_win_stage": 0.503257328990228
+      }
+    ]
+  },
+  "Bosnia and Herzegovina": {
+    "prob_win_world_cup": 0.0216,
+    "prob_reach_final": 0.0421,
+    "prob_reach_semifinal": 0.0866,
+    "prob_reach_quarterfinal": 0.1696,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Canada",
+          "Qatar",
+          "Switzerland"
+        ],
+        "expected_points": 4.0355,
+        "prob_advance": 0.6842
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0245,
+        "prob_reach_stage": 0.6842,
+        "prob_win_stage": 0.4900613855597778
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.012,
+        "prob_reach_stage": 0.3353,
+        "prob_win_stage": 0.5058156874440799
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0062,
+        "prob_reach_stage": 0.1696,
+        "prob_win_stage": 0.5106132075471698
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0033,
+        "prob_reach_stage": 0.0866,
+        "prob_win_stage": 0.4861431870669746
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0019,
+        "prob_reach_stage": 0.0421,
+        "prob_win_stage": 0.5130641330166271
+      }
+    ]
+  },
+  "Brazil": {
+    "prob_win_world_cup": 0.0259,
+    "prob_reach_final": 0.0523,
+    "prob_reach_semifinal": 0.1124,
+    "prob_reach_quarterfinal": 0.2216,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Haiti",
+          "Morocco",
+          "Scotland"
+        ],
+        "expected_points": 5.3071,
+        "prob_advance": 0.8885
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0322,
+        "prob_reach_stage": 0.8885,
+        "prob_win_stage": 0.4841868317388858
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0155,
+        "prob_reach_stage": 0.4302,
+        "prob_win_stage": 0.5151092515109251
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0082,
+        "prob_reach_stage": 0.2216,
+        "prob_win_stage": 0.5072202166064982
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0046,
+        "prob_reach_stage": 0.1124,
+        "prob_win_stage": 0.4653024911032028
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Colombia",
+        "probability_of_facing_opponent": 0.0023,
+        "prob_reach_stage": 0.0523,
+        "prob_win_stage": 0.49521988527724664
+      }
+    ]
+  },
+  "Canada": {
+    "prob_win_world_cup": 0.0172,
+    "prob_reach_final": 0.0327,
+    "prob_reach_semifinal": 0.0667,
+    "prob_reach_quarterfinal": 0.1356,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Bosnia and Herzegovina",
+          "Qatar",
+          "Switzerland"
+        ],
+        "expected_points": 3.417,
+        "prob_advance": 0.5674
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0184,
+        "prob_reach_stage": 0.5674,
+        "prob_win_stage": 0.4991187874515333
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Iran",
+        "probability_of_facing_opponent": 0.0095,
+        "prob_reach_stage": 0.2832,
+        "prob_win_stage": 0.4788135593220339
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0052,
+        "prob_reach_stage": 0.1356,
+        "prob_win_stage": 0.49188790560471973
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0028,
+        "prob_reach_stage": 0.0667,
+        "prob_win_stage": 0.4902548725637182
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Ecuador",
+        "probability_of_facing_opponent": 0.0016,
+        "prob_reach_stage": 0.0327,
+        "prob_win_stage": 0.5259938837920489
+      }
+    ]
+  },
+  "Cape Verde": {
+    "prob_win_world_cup": 0.0106,
+    "prob_reach_final": 0.0216,
+    "prob_reach_semifinal": 0.0443,
+    "prob_reach_quarterfinal": 0.0909,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Saudi Arabia",
+          "Spain",
+          "Uruguay"
+        ],
+        "expected_points": 2.4428,
+        "prob_advance": 0.3709
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0135,
+        "prob_reach_stage": 0.3709,
+        "prob_win_stage": 0.5001348072256673
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0064,
+        "prob_reach_stage": 0.1855,
+        "prob_win_stage": 0.49002695417789754
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0042,
+        "prob_reach_stage": 0.0909,
+        "prob_win_stage": 0.48734873487348734
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0021,
+        "prob_reach_stage": 0.0443,
+        "prob_win_stage": 0.48758465011286684
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.001,
+        "prob_reach_stage": 0.0216,
+        "prob_win_stage": 0.4907407407407407
+      }
+    ]
+  },
+  "Colombia": {
+    "prob_win_world_cup": 0.03,
+    "prob_reach_final": 0.0554,
+    "prob_reach_semifinal": 0.1091,
+    "prob_reach_quarterfinal": 0.2143,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Congo DR",
+          "Portugal",
+          "Uzbekistan"
+        ],
+        "expected_points": 5.0503,
+        "prob_advance": 0.8536
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0275,
+        "prob_reach_stage": 0.8536,
+        "prob_win_stage": 0.49988284910965325
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0153,
+        "prob_reach_stage": 0.4267,
+        "prob_win_stage": 0.5022263885633934
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.009,
+        "prob_reach_stage": 0.2143,
+        "prob_win_stage": 0.5090993933737751
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0045,
+        "prob_reach_stage": 0.1091,
+        "prob_win_stage": 0.5077910174152154
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0027,
+        "prob_reach_stage": 0.0554,
+        "prob_win_stage": 0.5415162454873647
+      }
+    ]
+  },
+  "Congo DR": {
+    "prob_win_world_cup": 0.0115,
+    "prob_reach_final": 0.0222,
+    "prob_reach_semifinal": 0.0473,
+    "prob_reach_quarterfinal": 0.0943,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Colombia",
+          "Portugal",
+          "Uzbekistan"
+        ],
+        "expected_points": 2.6616,
+        "prob_advance": 0.4158
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0142,
+        "prob_reach_stage": 0.4158,
+        "prob_win_stage": 0.4862914862914863
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.007,
+        "prob_reach_stage": 0.2022,
+        "prob_win_stage": 0.46636993076162214
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.004,
+        "prob_reach_stage": 0.0943,
+        "prob_win_stage": 0.5015906680805939
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0021,
+        "prob_reach_stage": 0.0473,
+        "prob_win_stage": 0.4693446088794926
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0012,
+        "prob_reach_stage": 0.0222,
+        "prob_win_stage": 0.518018018018018
+      }
+    ]
+  },
+  "Cote d'Ivoire": {
+    "prob_win_world_cup": 0.0252,
+    "prob_reach_final": 0.0532,
+    "prob_reach_semifinal": 0.1065,
+    "prob_reach_quarterfinal": 0.2087,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Curacao",
+          "Ecuador",
+          "Germany"
+        ],
+        "expected_points": 4.7597,
+        "prob_advance": 0.809
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0289,
+        "prob_reach_stage": 0.809,
+        "prob_win_stage": 0.5128553770086526
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0143,
+        "prob_reach_stage": 0.4149,
+        "prob_win_stage": 0.5030127741624488
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0082,
+        "prob_reach_stage": 0.2087,
+        "prob_win_stage": 0.5103018687110685
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0045,
+        "prob_reach_stage": 0.1065,
+        "prob_win_stage": 0.49953051643192486
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0025,
+        "prob_reach_stage": 0.0532,
+        "prob_win_stage": 0.4736842105263158
+      }
+    ]
+  },
+  "Croatia": {
+    "prob_win_world_cup": 0.0275,
+    "prob_reach_final": 0.0531,
+    "prob_reach_semifinal": 0.1044,
+    "prob_reach_quarterfinal": 0.2095,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "England",
+          "Ghana",
+          "Panama"
+        ],
+        "expected_points": 4.8723,
+        "prob_advance": 0.8304
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0275,
+        "prob_reach_stage": 0.8304,
+        "prob_win_stage": 0.5004816955684008
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0145,
+        "prob_reach_stage": 0.4156,
+        "prob_win_stage": 0.5040904716073147
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.008,
+        "prob_reach_stage": 0.2095,
+        "prob_win_stage": 0.49832935560859193
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0042,
+        "prob_reach_stage": 0.1044,
+        "prob_win_stage": 0.5086206896551724
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0026,
+        "prob_reach_stage": 0.0531,
+        "prob_win_stage": 0.5178907721280602
+      }
+    ]
+  },
+  "Curacao": {
+    "prob_win_world_cup": 0.0065,
+    "prob_reach_final": 0.0136,
+    "prob_reach_semifinal": 0.0305,
+    "prob_reach_quarterfinal": 0.063,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Cote d'Ivoire",
+          "Ecuador",
+          "Germany"
+        ],
+        "expected_points": 1.9796,
+        "prob_advance": 0.2658
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0093,
+        "prob_reach_stage": 0.2658,
+        "prob_win_stage": 0.4826937547027841
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0058,
+        "prob_reach_stage": 0.1283,
+        "prob_win_stage": 0.49103663289166016
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Colombia",
+        "probability_of_facing_opponent": 0.0031,
+        "prob_reach_stage": 0.063,
+        "prob_win_stage": 0.48412698412698413
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Czechia",
+        "probability_of_facing_opponent": 0.0015,
+        "prob_reach_stage": 0.0305,
+        "prob_win_stage": 0.4459016393442623
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0008,
+        "prob_reach_stage": 0.0136,
+        "prob_win_stage": 0.47794117647058826
+      }
+    ]
+  },
+  "Czechia": {
+    "prob_win_world_cup": 0.0262,
+    "prob_reach_final": 0.0542,
+    "prob_reach_semifinal": 0.1062,
+    "prob_reach_quarterfinal": 0.2032,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Mexico",
+          "South Africa",
+          "South Korea"
+        ],
+        "expected_points": 4.9826,
+        "prob_advance": 0.8264
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0268,
+        "prob_reach_stage": 0.8264,
+        "prob_win_stage": 0.5016940948693127
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0145,
+        "prob_reach_stage": 0.4146,
+        "prob_win_stage": 0.49011095031355517
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Netherlands",
+        "probability_of_facing_opponent": 0.0079,
+        "prob_reach_stage": 0.2032,
+        "prob_win_stage": 0.5226377952755906
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0043,
+        "prob_reach_stage": 0.1062,
+        "prob_win_stage": 0.5103578154425612
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0027,
+        "prob_reach_stage": 0.0542,
+        "prob_win_stage": 0.48339483394833954
+      }
+    ]
+  },
+  "Ecuador": {
+    "prob_win_world_cup": 0.0283,
+    "prob_reach_final": 0.0562,
+    "prob_reach_semifinal": 0.1147,
+    "prob_reach_quarterfinal": 0.2275,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Cote d'Ivoire",
+          "Curacao",
+          "Germany"
+        ],
+        "expected_points": 5.4002,
+        "prob_advance": 0.8796
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0284,
+        "prob_reach_stage": 0.8796,
+        "prob_win_stage": 0.5082992269213279
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0158,
+        "prob_reach_stage": 0.4471,
+        "prob_win_stage": 0.5088347125922612
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0094,
+        "prob_reach_stage": 0.2275,
+        "prob_win_stage": 0.5041758241758242
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Switzerland",
+        "probability_of_facing_opponent": 0.0044,
+        "prob_reach_stage": 0.1147,
+        "prob_win_stage": 0.4899738448125545
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0025,
+        "prob_reach_stage": 0.0562,
+        "prob_win_stage": 0.50355871886121
+      }
+    ]
+  },
+  "Egypt": {
+    "prob_win_world_cup": 0.0209,
+    "prob_reach_final": 0.0424,
+    "prob_reach_semifinal": 0.0854,
+    "prob_reach_quarterfinal": 0.175,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Belgium",
+          "Iran",
+          "New Zealand"
+        ],
+        "expected_points": 4.0028,
+        "prob_advance": 0.7044
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0234,
+        "prob_reach_stage": 0.7044,
+        "prob_win_stage": 0.4909142532651902
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0126,
+        "prob_reach_stage": 0.3458,
+        "prob_win_stage": 0.5060728744939271
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0069,
+        "prob_reach_stage": 0.175,
+        "prob_win_stage": 0.48800000000000004
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0038,
+        "prob_reach_stage": 0.0854,
+        "prob_win_stage": 0.4964871194379391
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0021,
+        "prob_reach_stage": 0.0424,
+        "prob_win_stage": 0.49292452830188677
+      }
+    ]
+  },
+  "England": {
+    "prob_win_world_cup": 0.0336,
+    "prob_reach_final": 0.0655,
+    "prob_reach_semifinal": 0.1286,
+    "prob_reach_quarterfinal": 0.251,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Croatia",
+          "Ghana",
+          "Panama"
+        ],
+        "expected_points": 6.485,
+        "prob_advance": 0.9618
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Brazil",
+        "probability_of_facing_opponent": 0.0322,
+        "prob_reach_stage": 0.9618,
+        "prob_win_stage": 0.5133083801206072
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.017,
+        "prob_reach_stage": 0.4937,
+        "prob_win_stage": 0.5084059145229897
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0099,
+        "prob_reach_stage": 0.251,
+        "prob_win_stage": 0.5123505976095617
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0063,
+        "prob_reach_stage": 0.1286,
+        "prob_win_stage": 0.5093312597200622
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0027,
+        "prob_reach_stage": 0.0655,
+        "prob_win_stage": 0.5129770992366411
+      }
+    ]
+  },
+  "France": {
+    "prob_win_world_cup": 0.035,
+    "prob_reach_final": 0.0675,
+    "prob_reach_semifinal": 0.1352,
+    "prob_reach_quarterfinal": 0.2595,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Iraq",
+          "Norway",
+          "Senegal"
+        ],
+        "expected_points": 6.2456,
+        "prob_advance": 0.9426
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0291,
+        "prob_reach_stage": 0.9426,
+        "prob_win_stage": 0.5216422660725653
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0177,
+        "prob_reach_stage": 0.4917,
+        "prob_win_stage": 0.5277608297742525
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0099,
+        "prob_reach_stage": 0.2595,
+        "prob_win_stage": 0.5210019267822735
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0063,
+        "prob_reach_stage": 0.1352,
+        "prob_win_stage": 0.4992603550295859
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Colombia",
+        "probability_of_facing_opponent": 0.0027,
+        "prob_reach_stage": 0.0675,
+        "prob_win_stage": 0.5185185185185185
+      }
+    ]
+  },
+  "Germany": {
+    "prob_win_world_cup": 0.0234,
+    "prob_reach_final": 0.047,
+    "prob_reach_semifinal": 0.094,
+    "prob_reach_quarterfinal": 0.1902,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Cote d'Ivoire",
+          "Curacao",
+          "Ecuador"
+        ],
+        "expected_points": 4.3357,
+        "prob_advance": 0.7497
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0255,
+        "prob_reach_stage": 0.7497,
+        "prob_win_stage": 0.5015339469120982
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0139,
+        "prob_reach_stage": 0.376,
+        "prob_win_stage": 0.5058510638297873
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0069,
+        "prob_reach_stage": 0.1902,
+        "prob_win_stage": 0.4942166140904311
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0034,
+        "prob_reach_stage": 0.094,
+        "prob_win_stage": 0.5
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0026,
+        "prob_reach_stage": 0.047,
+        "prob_win_stage": 0.4978723404255319
+      }
+    ]
+  },
+  "Ghana": {
+    "prob_win_world_cup": 0.0133,
+    "prob_reach_final": 0.0262,
+    "prob_reach_semifinal": 0.058,
+    "prob_reach_quarterfinal": 0.1228,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Croatia",
+          "England",
+          "Panama"
+        ],
+        "expected_points": 3.2346,
+        "prob_advance": 0.5456
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0186,
+        "prob_reach_stage": 0.5456,
+        "prob_win_stage": 0.4805718475073314
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0099,
+        "prob_reach_stage": 0.2622,
+        "prob_win_stage": 0.46834477498093063
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0056,
+        "prob_reach_stage": 0.1228,
+        "prob_win_stage": 0.4723127035830619
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Cote d'Ivoire",
+        "probability_of_facing_opponent": 0.0024,
+        "prob_reach_stage": 0.058,
+        "prob_win_stage": 0.4517241379310345
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0012,
+        "prob_reach_stage": 0.0262,
+        "prob_win_stage": 0.5076335877862594
+      }
+    ]
+  },
+  "Haiti": {
+    "prob_win_world_cup": 0.0033,
+    "prob_reach_final": 0.0068,
+    "prob_reach_semifinal": 0.0159,
+    "prob_reach_quarterfinal": 0.0303,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Brazil",
+          "Morocco",
+          "Scotland"
+        ],
+        "expected_points": 1.3264,
+        "prob_advance": 0.1358
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.005,
+        "prob_reach_stage": 0.1358,
+        "prob_win_stage": 0.47128129602356406
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Austria",
+        "probability_of_facing_opponent": 0.0025,
+        "prob_reach_stage": 0.064,
+        "prob_win_stage": 0.4734375
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0012,
+        "prob_reach_stage": 0.0303,
+        "prob_win_stage": 0.5247524752475248
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Brazil",
+        "probability_of_facing_opponent": 0.0008,
+        "prob_reach_stage": 0.0159,
+        "prob_win_stage": 0.42767295597484273
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0005,
+        "prob_reach_stage": 0.0068,
+        "prob_win_stage": 0.4852941176470588
+      }
+    ]
+  },
+  "Iran": {
+    "prob_win_world_cup": 0.0226,
+    "prob_reach_final": 0.0478,
+    "prob_reach_semifinal": 0.0943,
+    "prob_reach_quarterfinal": 0.1971,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Belgium",
+          "Egypt",
+          "New Zealand"
+        ],
+        "expected_points": 4.6548,
+        "prob_advance": 0.8001
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0253,
+        "prob_reach_stage": 0.8001,
+        "prob_win_stage": 0.49968753905761776
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0142,
+        "prob_reach_stage": 0.3998,
+        "prob_win_stage": 0.49299649824912456
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0083,
+        "prob_reach_stage": 0.1971,
+        "prob_win_stage": 0.47843734145104005
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0039,
+        "prob_reach_stage": 0.0943,
+        "prob_win_stage": 0.5068928950159067
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.002,
+        "prob_reach_stage": 0.0478,
+        "prob_win_stage": 0.4728033472803347
+      }
+    ]
+  },
+  "Iraq": {
+    "prob_win_world_cup": 0.007,
+    "prob_reach_final": 0.0159,
+    "prob_reach_semifinal": 0.0334,
+    "prob_reach_quarterfinal": 0.074,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "France",
+          "Norway",
+          "Senegal"
+        ],
+        "expected_points": 2.174,
+        "prob_advance": 0.3143
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0109,
+        "prob_reach_stage": 0.3143,
+        "prob_win_stage": 0.4740693604836143
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Ecuador",
+        "probability_of_facing_opponent": 0.0053,
+        "prob_reach_stage": 0.149,
+        "prob_win_stage": 0.4966442953020134
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0032,
+        "prob_reach_stage": 0.074,
+        "prob_win_stage": 0.45135135135135135
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.0018,
+        "prob_reach_stage": 0.0334,
+        "prob_win_stage": 0.4760479041916168
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0011,
+        "prob_reach_stage": 0.0159,
+        "prob_win_stage": 0.440251572327044
+      }
+    ]
+  },
+  "Japan": {
+    "prob_win_world_cup": 0.0267,
+    "prob_reach_final": 0.055,
+    "prob_reach_semifinal": 0.1125,
+    "prob_reach_quarterfinal": 0.2161,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Netherlands",
+          "Sweden",
+          "Tunisia"
+        ],
+        "expected_points": 4.937,
+        "prob_advance": 0.8117
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0266,
+        "prob_reach_stage": 0.8117,
+        "prob_win_stage": 0.510040655414562
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0143,
+        "prob_reach_stage": 0.414,
+        "prob_win_stage": 0.5219806763285024
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0086,
+        "prob_reach_stage": 0.2161,
+        "prob_win_stage": 0.5205923183711245
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0048,
+        "prob_reach_stage": 0.1125,
+        "prob_win_stage": 0.4888888888888889
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0026,
+        "prob_reach_stage": 0.055,
+        "prob_win_stage": 0.48545454545454547
+      }
+    ]
+  },
+  "Jordan": {
+    "prob_win_world_cup": 0.0037,
+    "prob_reach_final": 0.0085,
+    "prob_reach_semifinal": 0.02,
+    "prob_reach_quarterfinal": 0.0427,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Algeria",
+          "Argentina",
+          "Austria"
+        ],
+        "expected_points": 1.6094,
+        "prob_advance": 0.1957
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0072,
+        "prob_reach_stage": 0.1957,
+        "prob_win_stage": 0.4716402657128257
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0044,
+        "prob_reach_stage": 0.0923,
+        "prob_win_stage": 0.46262188515709646
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0015,
+        "prob_reach_stage": 0.0427,
+        "prob_win_stage": 0.46838407494145196
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0009,
+        "prob_reach_stage": 0.02,
+        "prob_win_stage": 0.42500000000000004
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Japan",
+        "probability_of_facing_opponent": 0.0005,
+        "prob_reach_stage": 0.0085,
+        "prob_win_stage": 0.43529411764705883
+      }
+    ]
+  },
+  "Mexico": {
+    "prob_win_world_cup": 0.0151,
+    "prob_reach_final": 0.032,
+    "prob_reach_semifinal": 0.0644,
+    "prob_reach_quarterfinal": 0.1328,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Czechia",
+          "South Africa",
+          "South Korea"
+        ],
+        "expected_points": 3.3321,
+        "prob_advance": 0.5561
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0181,
+        "prob_reach_stage": 0.5561,
+        "prob_win_stage": 0.4957741413414853
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.01,
+        "prob_reach_stage": 0.2757,
+        "prob_win_stage": 0.4816829887558941
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0057,
+        "prob_reach_stage": 0.1328,
+        "prob_win_stage": 0.48493975903614456
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Brazil",
+        "probability_of_facing_opponent": 0.0026,
+        "prob_reach_stage": 0.0644,
+        "prob_win_stage": 0.4968944099378882
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0016,
+        "prob_reach_stage": 0.032,
+        "prob_win_stage": 0.471875
+      }
+    ]
+  },
+  "Morocco": {
+    "prob_win_world_cup": 0.0317,
+    "prob_reach_final": 0.066,
+    "prob_reach_semifinal": 0.1218,
+    "prob_reach_quarterfinal": 0.2416,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Brazil",
+          "Haiti",
+          "Scotland"
+        ],
+        "expected_points": 5.9095,
+        "prob_advance": 0.9351
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0307,
+        "prob_reach_stage": 0.9351,
+        "prob_win_stage": 0.5067907175703134
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0167,
+        "prob_reach_stage": 0.4739,
+        "prob_win_stage": 0.5098121966659633
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Ecuador",
+        "probability_of_facing_opponent": 0.0094,
+        "prob_reach_stage": 0.2416,
+        "prob_win_stage": 0.5041390728476821
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0047,
+        "prob_reach_stage": 0.1218,
+        "prob_win_stage": 0.541871921182266
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.003,
+        "prob_reach_stage": 0.066,
+        "prob_win_stage": 0.4803030303030303
+      }
+    ]
+  },
+  "Netherlands": {
+    "prob_win_world_cup": 0.023,
+    "prob_reach_final": 0.0494,
+    "prob_reach_semifinal": 0.1001,
+    "prob_reach_quarterfinal": 0.1994,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Japan",
+          "Sweden",
+          "Tunisia"
+        ],
+        "expected_points": 4.7641,
+        "prob_advance": 0.8
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0291,
+        "prob_reach_stage": 0.8,
+        "prob_win_stage": 0.4936249999999999
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0147,
+        "prob_reach_stage": 0.3949,
+        "prob_win_stage": 0.5049379589769563
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Czechia",
+        "probability_of_facing_opponent": 0.0079,
+        "prob_reach_stage": 0.1994,
+        "prob_win_stage": 0.5020060180541625
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0036,
+        "prob_reach_stage": 0.1001,
+        "prob_win_stage": 0.4935064935064935
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0022,
+        "prob_reach_stage": 0.0494,
+        "prob_win_stage": 0.46558704453441296
+      }
+    ]
+  },
+  "New Zealand": {
+    "prob_win_world_cup": 0.0057,
+    "prob_reach_final": 0.0112,
+    "prob_reach_semifinal": 0.0235,
+    "prob_reach_quarterfinal": 0.05,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Belgium",
+          "Egypt",
+          "Iran"
+        ],
+        "expected_points": 1.7635,
+        "prob_advance": 0.225
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Croatia",
+        "probability_of_facing_opponent": 0.0079,
+        "prob_reach_stage": 0.225,
+        "prob_win_stage": 0.47911111111111115
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0052,
+        "prob_reach_stage": 0.1078,
+        "prob_win_stage": 0.46382189239332094
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.002,
+        "prob_reach_stage": 0.05,
+        "prob_win_stage": 0.47
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Switzerland",
+        "probability_of_facing_opponent": 0.0014,
+        "prob_reach_stage": 0.0235,
+        "prob_win_stage": 0.4765957446808511
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0008,
+        "prob_reach_stage": 0.0112,
+        "prob_win_stage": 0.5089285714285714
+      }
+    ]
+  },
+  "Norway": {
+    "prob_win_world_cup": 0.0184,
+    "prob_reach_final": 0.0405,
+    "prob_reach_semifinal": 0.0747,
+    "prob_reach_quarterfinal": 0.1523,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "France",
+          "Iraq",
+          "Senegal"
+        ],
+        "expected_points": 3.6268,
+        "prob_advance": 0.6263
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0218,
+        "prob_reach_stage": 0.6263,
+        "prob_win_stage": 0.48650806322848483
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0115,
+        "prob_reach_stage": 0.3047,
+        "prob_win_stage": 0.4998359041680341
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0059,
+        "prob_reach_stage": 0.1523,
+        "prob_win_stage": 0.4904793171372292
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0036,
+        "prob_reach_stage": 0.0747,
+        "prob_win_stage": 0.5421686746987951
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0018,
+        "prob_reach_stage": 0.0405,
+        "prob_win_stage": 0.45432098765432094
+      }
+    ]
+  },
+  "Panama": {
+    "prob_win_world_cup": 0.0064,
+    "prob_reach_final": 0.0147,
+    "prob_reach_semifinal": 0.0304,
+    "prob_reach_quarterfinal": 0.0641,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Croatia",
+          "England",
+          "Ghana"
+        ],
+        "expected_points": 2.0309,
+        "prob_advance": 0.2762
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0103,
+        "prob_reach_stage": 0.2762,
+        "prob_win_stage": 0.4869659666908038
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0062,
+        "prob_reach_stage": 0.1345,
+        "prob_win_stage": 0.4765799256505576
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0028,
+        "prob_reach_stage": 0.0641,
+        "prob_win_stage": 0.4742589703588143
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0015,
+        "prob_reach_stage": 0.0304,
+        "prob_win_stage": 0.48355263157894735
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.001,
+        "prob_reach_stage": 0.0147,
+        "prob_win_stage": 0.435374149659864
+      }
+    ]
+  },
+  "Paraguay": {
+    "prob_win_world_cup": 0.0189,
+    "prob_reach_final": 0.0413,
+    "prob_reach_semifinal": 0.0837,
+    "prob_reach_quarterfinal": 0.1692,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Australia",
+          "Turkey",
+          "United States"
+        ],
+        "expected_points": 3.9677,
+        "prob_advance": 0.6651
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0243,
+        "prob_reach_stage": 0.6651,
+        "prob_win_stage": 0.5030822432716885
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0132,
+        "prob_reach_stage": 0.3346,
+        "prob_win_stage": 0.5056784219964136
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0067,
+        "prob_reach_stage": 0.1692,
+        "prob_win_stage": 0.4946808510638298
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Croatia",
+        "probability_of_facing_opponent": 0.0034,
+        "prob_reach_stage": 0.0837,
+        "prob_win_stage": 0.49342891278375156
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.0018,
+        "prob_reach_stage": 0.0413,
+        "prob_win_stage": 0.45762711864406774
+      }
+    ]
+  },
+  "Portugal": {
+    "prob_win_world_cup": 0.0358,
+    "prob_reach_final": 0.0653,
+    "prob_reach_semifinal": 0.1282,
+    "prob_reach_quarterfinal": 0.2515,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Colombia",
+          "Congo DR",
+          "Uzbekistan"
+        ],
+        "expected_points": 6.3728,
+        "prob_advance": 0.953
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0307,
+        "prob_reach_stage": 0.953,
+        "prob_win_stage": 0.5144805876180483
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.017,
+        "prob_reach_stage": 0.4903,
+        "prob_win_stage": 0.5129512543340812
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0093,
+        "prob_reach_stage": 0.2515,
+        "prob_win_stage": 0.509741550695825
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0049,
+        "prob_reach_stage": 0.1282,
+        "prob_win_stage": 0.5093603744149765
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0032,
+        "prob_reach_stage": 0.0653,
+        "prob_win_stage": 0.5482388973966309
+      }
+    ]
+  },
+  "Qatar": {
+    "prob_win_world_cup": 0.0188,
+    "prob_reach_final": 0.0368,
+    "prob_reach_semifinal": 0.0735,
+    "prob_reach_quarterfinal": 0.153,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Bosnia and Herzegovina",
+          "Canada",
+          "Switzerland"
+        ],
+        "expected_points": 3.6584,
+        "prob_advance": 0.6126
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0201,
+        "prob_reach_stage": 0.6126,
+        "prob_win_stage": 0.4853085210577865
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0104,
+        "prob_reach_stage": 0.2973,
+        "prob_win_stage": 0.5146316851664985
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0055,
+        "prob_reach_stage": 0.153,
+        "prob_win_stage": 0.48039215686274506
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Colombia",
+        "probability_of_facing_opponent": 0.0034,
+        "prob_reach_stage": 0.0735,
+        "prob_win_stage": 0.5006802721088436
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0016,
+        "prob_reach_stage": 0.0368,
+        "prob_win_stage": 0.5108695652173914
+      }
+    ]
+  },
+  "Saudi Arabia": {
+    "prob_win_world_cup": 0.0147,
+    "prob_reach_final": 0.0309,
+    "prob_reach_semifinal": 0.0611,
+    "prob_reach_quarterfinal": 0.1212,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Cape Verde",
+          "Spain",
+          "Uruguay"
+        ],
+        "expected_points": 2.9547,
+        "prob_advance": 0.4903
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0173,
+        "prob_reach_stage": 0.4903,
+        "prob_win_stage": 0.4923516214562513
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0092,
+        "prob_reach_stage": 0.2414,
+        "prob_win_stage": 0.5020712510356256
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.005,
+        "prob_reach_stage": 0.1212,
+        "prob_win_stage": 0.5041254125412541
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.0027,
+        "prob_reach_stage": 0.0611,
+        "prob_win_stage": 0.5057283142389525
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Switzerland",
+        "probability_of_facing_opponent": 0.0015,
+        "prob_reach_stage": 0.0309,
+        "prob_win_stage": 0.4757281553398058
+      }
+    ]
+  },
+  "Scotland": {
+    "prob_win_world_cup": 0.0217,
+    "prob_reach_final": 0.0428,
+    "prob_reach_semifinal": 0.0853,
+    "prob_reach_quarterfinal": 0.1727,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Brazil",
+          "Haiti",
+          "Morocco"
+        ],
+        "expected_points": 4.0667,
+        "prob_advance": 0.7294
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0238,
+        "prob_reach_stage": 0.7294,
+        "prob_win_stage": 0.49081436797367695
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0129,
+        "prob_reach_stage": 0.358,
+        "prob_win_stage": 0.4824022346368715
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0066,
+        "prob_reach_stage": 0.1727,
+        "prob_win_stage": 0.49392009264620734
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.0039,
+        "prob_reach_stage": 0.0853,
+        "prob_win_stage": 0.5017584994138335
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Croatia",
+        "probability_of_facing_opponent": 0.0022,
+        "prob_reach_stage": 0.0428,
+        "prob_win_stage": 0.5070093457943926
+      }
+    ]
+  },
+  "Senegal": {
+    "prob_win_world_cup": 0.0225,
+    "prob_reach_final": 0.0461,
+    "prob_reach_semifinal": 0.086,
+    "prob_reach_quarterfinal": 0.1831,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "France",
+          "Iraq",
+          "Norway"
+        ],
+        "expected_points": 4.4877,
+        "prob_advance": 0.7727
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0264,
+        "prob_reach_stage": 0.7727,
+        "prob_win_stage": 0.49501747120486606
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0137,
+        "prob_reach_stage": 0.3825,
+        "prob_win_stage": 0.4786928104575164
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0068,
+        "prob_reach_stage": 0.1831,
+        "prob_win_stage": 0.46968869470234836
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0037,
+        "prob_reach_stage": 0.086,
+        "prob_win_stage": 0.5360465116279071
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.002,
+        "prob_reach_stage": 0.0461,
+        "prob_win_stage": 0.48806941431670275
+      }
+    ]
+  },
+  "South Africa": {
+    "prob_win_world_cup": 0.0122,
+    "prob_reach_final": 0.0259,
+    "prob_reach_semifinal": 0.0539,
+    "prob_reach_quarterfinal": 0.105,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Czechia",
+          "Mexico",
+          "South Korea"
+        ],
+        "expected_points": 2.7912,
+        "prob_advance": 0.4412
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0151,
+        "prob_reach_stage": 0.4412,
+        "prob_win_stage": 0.4959202175883953
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0078,
+        "prob_reach_stage": 0.2188,
+        "prob_win_stage": 0.479890310786106
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0042,
+        "prob_reach_stage": 0.105,
+        "prob_win_stage": 0.5133333333333334
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0026,
+        "prob_reach_stage": 0.0539,
+        "prob_win_stage": 0.48051948051948046
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0015,
+        "prob_reach_stage": 0.0259,
+        "prob_win_stage": 0.4710424710424711
+      }
+    ]
+  },
+  "South Korea": {
+    "prob_win_world_cup": 0.0304,
+    "prob_reach_final": 0.0568,
+    "prob_reach_semifinal": 0.1146,
+    "prob_reach_quarterfinal": 0.2254,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Czechia",
+          "Mexico",
+          "South Africa"
+        ],
+        "expected_points": 5.2239,
+        "prob_advance": 0.8552
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0276,
+        "prob_reach_stage": 0.8552,
+        "prob_win_stage": 0.5122778297474275
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0146,
+        "prob_reach_stage": 0.4381,
+        "prob_win_stage": 0.5144944076694818
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0082,
+        "prob_reach_stage": 0.2254,
+        "prob_win_stage": 0.5084294587400178
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0044,
+        "prob_reach_stage": 0.1146,
+        "prob_win_stage": 0.49563699825479934
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Turkey",
+        "probability_of_facing_opponent": 0.0028,
+        "prob_reach_stage": 0.0568,
+        "prob_win_stage": 0.5352112676056338
+      }
+    ]
+  },
+  "Spain": {
+    "prob_win_world_cup": 0.0331,
+    "prob_reach_final": 0.0676,
+    "prob_reach_semifinal": 0.1286,
+    "prob_reach_quarterfinal": 0.2521,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Cape Verde",
+          "Saudi Arabia",
+          "Uruguay"
+        ],
+        "expected_points": 6.0676,
+        "prob_advance": 0.9369
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0297,
+        "prob_reach_stage": 0.9369,
+        "prob_win_stage": 0.5192656633578824
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0177,
+        "prob_reach_stage": 0.4865,
+        "prob_win_stage": 0.518191161356629
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0092,
+        "prob_reach_stage": 0.2521,
+        "prob_win_stage": 0.510115033716779
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0049,
+        "prob_reach_stage": 0.1286,
+        "prob_win_stage": 0.5256609642301711
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0027,
+        "prob_reach_stage": 0.0676,
+        "prob_win_stage": 0.4896449704142012
+      }
+    ]
+  },
+  "Sweden": {
+    "prob_win_world_cup": 0.0191,
+    "prob_reach_final": 0.0424,
+    "prob_reach_semifinal": 0.0831,
+    "prob_reach_quarterfinal": 0.1689,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Japan",
+          "Netherlands",
+          "Tunisia"
+        ],
+        "expected_points": 4.0242,
+        "prob_advance": 0.6825
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0231,
+        "prob_reach_stage": 0.6825,
+        "prob_win_stage": 0.4967032967032967
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0122,
+        "prob_reach_stage": 0.339,
+        "prob_win_stage": 0.49823008849557515
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0062,
+        "prob_reach_stage": 0.1689,
+        "prob_win_stage": 0.4920071047957371
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0037,
+        "prob_reach_stage": 0.0831,
+        "prob_win_stage": 0.5102286401925391
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0024,
+        "prob_reach_stage": 0.0424,
+        "prob_win_stage": 0.45047169811320753
+      }
+    ]
+  },
+  "Switzerland": {
+    "prob_win_world_cup": 0.0282,
+    "prob_reach_final": 0.0523,
+    "prob_reach_semifinal": 0.1054,
+    "prob_reach_quarterfinal": 0.2134,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Bosnia and Herzegovina",
+          "Canada",
+          "Qatar"
+        ],
+        "expected_points": 5.1337,
+        "prob_advance": 0.8426
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.029,
+        "prob_reach_stage": 0.8426,
+        "prob_win_stage": 0.5073581770709708
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0146,
+        "prob_reach_stage": 0.4275,
+        "prob_win_stage": 0.4991812865497076
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0079,
+        "prob_reach_stage": 0.2134,
+        "prob_win_stage": 0.4939081537019681
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Ecuador",
+        "probability_of_facing_opponent": 0.0044,
+        "prob_reach_stage": 0.1054,
+        "prob_win_stage": 0.49620493358633777
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.002,
+        "prob_reach_stage": 0.0523,
+        "prob_win_stage": 0.5391969407265774
+      }
+    ]
+  },
+  "Tunisia": {
+    "prob_win_world_cup": 0.0119,
+    "prob_reach_final": 0.0229,
+    "prob_reach_semifinal": 0.049,
+    "prob_reach_quarterfinal": 0.098,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Japan",
+          "Netherlands",
+          "Sweden"
+        ],
+        "expected_points": 2.7163,
+        "prob_advance": 0.4208
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0151,
+        "prob_reach_stage": 0.4208,
+        "prob_win_stage": 0.4923954372623574
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0075,
+        "prob_reach_stage": 0.2072,
+        "prob_win_stage": 0.472972972972973
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0043,
+        "prob_reach_stage": 0.098,
+        "prob_win_stage": 0.5
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Colombia",
+        "probability_of_facing_opponent": 0.0022,
+        "prob_reach_stage": 0.049,
+        "prob_win_stage": 0.4673469387755102
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Croatia",
+        "probability_of_facing_opponent": 0.001,
+        "prob_reach_stage": 0.0229,
+        "prob_win_stage": 0.519650655021834
+      }
+    ]
+  },
+  "Turkey": {
+    "prob_win_world_cup": 0.025,
+    "prob_reach_final": 0.0488,
+    "prob_reach_semifinal": 0.0937,
+    "prob_reach_quarterfinal": 0.1839,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Australia",
+          "Paraguay",
+          "United States"
+        ],
+        "expected_points": 4.5164,
+        "prob_advance": 0.7491
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Brazil",
+        "probability_of_facing_opponent": 0.0241,
+        "prob_reach_stage": 0.7491,
+        "prob_win_stage": 0.5028701107996262
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0128,
+        "prob_reach_stage": 0.3767,
+        "prob_win_stage": 0.4881868861162729
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Portugal",
+        "probability_of_facing_opponent": 0.0065,
+        "prob_reach_stage": 0.1839,
+        "prob_win_stage": 0.5095160413268081
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0038,
+        "prob_reach_stage": 0.0937,
+        "prob_win_stage": 0.5208110992529349
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.0028,
+        "prob_reach_stage": 0.0488,
+        "prob_win_stage": 0.5122950819672131
+      }
+    ]
+  },
+  "United States": {
+    "prob_win_world_cup": 0.0237,
+    "prob_reach_final": 0.0449,
+    "prob_reach_semifinal": 0.0855,
+    "prob_reach_quarterfinal": 0.1695,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Australia",
+          "Paraguay",
+          "Turkey"
+        ],
+        "expected_points": 4.0809,
+        "prob_advance": 0.682
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0251,
+        "prob_reach_stage": 0.682,
+        "prob_win_stage": 0.4923753665689149
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Spain",
+        "probability_of_facing_opponent": 0.0119,
+        "prob_reach_stage": 0.3358,
+        "prob_win_stage": 0.5047647409172127
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0058,
+        "prob_reach_stage": 0.1695,
+        "prob_win_stage": 0.504424778761062
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Cote d'Ivoire",
+        "probability_of_facing_opponent": 0.0032,
+        "prob_reach_stage": 0.0855,
+        "prob_win_stage": 0.5251461988304094
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0026,
+        "prob_reach_stage": 0.0449,
+        "prob_win_stage": 0.5278396436525612
+      }
+    ]
+  },
+  "Uruguay": {
+    "prob_win_world_cup": 0.0274,
+    "prob_reach_final": 0.0505,
+    "prob_reach_semifinal": 0.1045,
+    "prob_reach_quarterfinal": 0.2048,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Cape Verde",
+          "Saudi Arabia",
+          "Spain"
+        ],
+        "expected_points": 5.005,
+        "prob_advance": 0.8419
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0277,
+        "prob_reach_stage": 0.8419,
+        "prob_win_stage": 0.4972086946193135
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "South Korea",
+        "probability_of_facing_opponent": 0.0133,
+        "prob_reach_stage": 0.4186,
+        "prob_win_stage": 0.48924988055422836
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "England",
+        "probability_of_facing_opponent": 0.0077,
+        "prob_reach_stage": 0.2048,
+        "prob_win_stage": 0.51025390625
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0045,
+        "prob_reach_stage": 0.1045,
+        "prob_win_stage": 0.48325358851674644
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0021,
+        "prob_reach_stage": 0.0505,
+        "prob_win_stage": 0.5425742574257425
+      }
+    ]
+  },
+  "Uzbekistan": {
+    "prob_win_world_cup": 0.0088,
+    "prob_reach_final": 0.0187,
+    "prob_reach_semifinal": 0.0423,
+    "prob_reach_quarterfinal": 0.0877,
+    "most_likely_path": [
+      {
+        "stage": "Group Stage",
+        "opponents": [
+          "Colombia",
+          "Congo DR",
+          "Portugal"
+        ],
+        "expected_points": 2.5079,
+        "prob_advance": 0.3853
+      },
+      {
+        "stage": "Round of 32",
+        "most_likely_opponent": "Belgium",
+        "probability_of_facing_opponent": 0.0136,
+        "prob_reach_stage": 0.3853,
+        "prob_win_stage": 0.49390085647547366
+      },
+      {
+        "stage": "Round of 16",
+        "most_likely_opponent": "Morocco",
+        "probability_of_facing_opponent": 0.0077,
+        "prob_reach_stage": 0.1903,
+        "prob_win_stage": 0.46085128744088283
+      },
+      {
+        "stage": "Quarterfinal",
+        "most_likely_opponent": "Argentina",
+        "probability_of_facing_opponent": 0.0037,
+        "prob_reach_stage": 0.0877,
+        "prob_win_stage": 0.4823261117445838
+      },
+      {
+        "stage": "Semifinal",
+        "most_likely_opponent": "France",
+        "probability_of_facing_opponent": 0.0022,
+        "prob_reach_stage": 0.0423,
+        "prob_win_stage": 0.4420803782505911
+      },
+      {
+        "stage": "Final",
+        "most_likely_opponent": "Norway",
+        "probability_of_facing_opponent": 0.0009,
+        "prob_reach_stage": 0.0187,
+        "prob_win_stage": 0.47058823529411764
+      }
+    ]
+  }
+}

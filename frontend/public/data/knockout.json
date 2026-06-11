@@ -1,0 +1,322 @@
+[
+  {
+    "match_id":73,
+    "date":"2026-06-28",
+    "round":"Round of 32",
+    "team_a_slot":"Runner-up Group A",
+    "team_b_slot":"Runner-up Group B",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":74,
+    "date":"2026-06-28",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group E",
+    "team_b_slot":"Best 3rd Group A\/B\/C\/D\/F",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":75,
+    "date":"2026-06-29",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group F",
+    "team_b_slot":"Runner-up Group C",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":76,
+    "date":"2026-06-29",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group C",
+    "team_b_slot":"Runner-up Group F",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":77,
+    "date":"2026-06-30",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group I",
+    "team_b_slot":"Best 3rd Group C\/D\/F\/G\/H",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":78,
+    "date":"2026-06-30",
+    "round":"Round of 32",
+    "team_a_slot":"Runner-up Group E",
+    "team_b_slot":"Runner-up Group I",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":79,
+    "date":"2026-07-01",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group A",
+    "team_b_slot":"Best 3rd Group C\/E\/F\/H\/I",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":80,
+    "date":"2026-07-01",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group L",
+    "team_b_slot":"Best 3rd Group E\/H\/I\/J\/K",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":81,
+    "date":"2026-07-02",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group D",
+    "team_b_slot":"Best 3rd Group B\/E\/F\/I\/J",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":82,
+    "date":"2026-07-02",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group G",
+    "team_b_slot":"Best 3rd Group A\/E\/H\/I\/J",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":83,
+    "date":"2026-07-03",
+    "round":"Round of 32",
+    "team_a_slot":"Runner-up Group K",
+    "team_b_slot":"Runner-up Group L",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":84,
+    "date":"2026-07-03",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group H",
+    "team_b_slot":"Runner-up Group J",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":85,
+    "date":"2026-07-03",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group B",
+    "team_b_slot":"Best 3rd Group E\/F\/G\/I\/J",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":86,
+    "date":"2026-07-03",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group J",
+    "team_b_slot":"Runner-up Group H",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":87,
+    "date":"2026-07-03",
+    "round":"Round of 32",
+    "team_a_slot":"Winner Group K",
+    "team_b_slot":"Best 3rd Group D\/E\/I\/J\/L",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":88,
+    "date":"2026-07-03",
+    "round":"Round of 32",
+    "team_a_slot":"Runner-up Group D",
+    "team_b_slot":"Runner-up Group G",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":89,
+    "date":"2026-07-04",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 73",
+    "team_b_slot":"Winner Match 75",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":90,
+    "date":"2026-07-04",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 74",
+    "team_b_slot":"Winner Match 77",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":91,
+    "date":"2026-07-05",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 76",
+    "team_b_slot":"Winner Match 78",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":92,
+    "date":"2026-07-05",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 79",
+    "team_b_slot":"Winner Match 80",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":93,
+    "date":"2026-07-06",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 83",
+    "team_b_slot":"Winner Match 84",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":94,
+    "date":"2026-07-06",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 81",
+    "team_b_slot":"Winner Match 82",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":95,
+    "date":"2026-07-07",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 86",
+    "team_b_slot":"Winner Match 88",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":96,
+    "date":"2026-07-07",
+    "round":"Round of 16",
+    "team_a_slot":"Winner Match 85",
+    "team_b_slot":"Winner Match 87",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":97,
+    "date":"2026-07-09",
+    "round":"Quarterfinal",
+    "team_a_slot":"Winner Match 89",
+    "team_b_slot":"Winner Match 90",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":98,
+    "date":"2026-07-10",
+    "round":"Quarterfinal",
+    "team_a_slot":"Winner Match 93",
+    "team_b_slot":"Winner Match 94",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":99,
+    "date":"2026-07-11",
+    "round":"Quarterfinal",
+    "team_a_slot":"Winner Match 91",
+    "team_b_slot":"Winner Match 92",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":100,
+    "date":"2026-07-11",
+    "round":"Quarterfinal",
+    "team_a_slot":"Winner Match 95",
+    "team_b_slot":"Winner Match 96",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":101,
+    "date":"2026-07-14",
+    "round":"Semifinal",
+    "team_a_slot":"Winner Match 97",
+    "team_b_slot":"Winner Match 98",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":102,
+    "date":"2026-07-15",
+    "round":"Semifinal",
+    "team_a_slot":"Winner Match 99",
+    "team_b_slot":"Winner Match 100",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":103,
+    "date":"2026-07-18",
+    "round":"Third-place match",
+    "team_a_slot":"Loser Match 101",
+    "team_b_slot":"Loser Match 102",
+    "stadium":null,
+    "city":null,
+    "country":null
+  },
+  {
+    "match_id":104,
+    "date":"2026-07-19",
+    "round":"Final",
+    "team_a_slot":"Winner Match 101",
+    "team_b_slot":"Winner Match 102",
+    "stadium":"New York New Jersey Stadium",
+    "city":"New York\/New Jersey",
+    "country":"United States"
+  }
+]

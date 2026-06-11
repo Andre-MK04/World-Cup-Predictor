@@ -1,0 +1,49 @@
+match_id,date,kickoff_local,team_a,team_b,team_a_score,team_b_score,group,tournament,stadium,city,country,neutral,round
+1,2022-11-20,19:00,Qatar,Ecuador,0,2,A,FIFA World Cup 2022,Al Bayt Stadium,Al Khor,Qatar,true,Group stage
+2,2022-11-21,16:00,Senegal,Netherlands,0,2,A,FIFA World Cup 2022,Al Thumama Stadium,Doha,Qatar,true,Group stage
+3,2022-11-21,16:00,England,Iran,6,2,B,FIFA World Cup 2022,Khalifa International Stadium,Al Rayyan,Qatar,true,Group stage
+4,2022-11-21,22:00,United States,Wales,1,1,B,FIFA World Cup 2022,Ahmad bin Ali Stadium,Al Rayyan,Qatar,true,Group stage
+5,2022-11-22,13:00,Argentina,Saudi Arabia,1,2,C,FIFA World Cup 2022,Lusail Stadium,Lusail,Qatar,true,Group stage
+6,2022-11-22,19:00,Mexico,Poland,0,0,C,FIFA World Cup 2022,Stadium 974,Doha,Qatar,true,Group stage
+7,2022-11-22,16:00,Denmark,Tunisia,0,0,D,FIFA World Cup 2022,Education City Stadium,Al Rayyan,Qatar,true,Group stage
+8,2022-11-22,22:00,France,Australia,4,1,D,FIFA World Cup 2022,Al Janoub Stadium,Al Wakrah,Qatar,true,Group stage
+9,2022-11-23,16:00,Germany,Japan,1,2,E,FIFA World Cup 2022,Khalifa International Stadium,Al Rayyan,Qatar,true,Group stage
+10,2022-11-23,19:00,Spain,Costa Rica,7,0,E,FIFA World Cup 2022,Al Thumama Stadium,Doha,Qatar,true,Group stage
+11,2022-11-23,13:00,Morocco,Croatia,0,0,F,FIFA World Cup 2022,Al Bayt Stadium,Al Khor,Qatar,true,Group stage
+12,2022-11-23,22:00,Belgium,Canada,1,0,F,FIFA World Cup 2022,Ahmad bin Ali Stadium,Al Rayyan,Qatar,true,Group stage
+13,2022-11-24,13:00,Switzerland,Cameroon,1,0,G,FIFA World Cup 2022,Al Janoub Stadium,Al Wakrah,Qatar,true,Group stage
+14,2022-11-24,22:00,Brazil,Serbia,2,0,G,FIFA World Cup 2022,Lusail Stadium,Lusail,Qatar,true,Group stage
+15,2022-11-24,16:00,Uruguay,South Korea,0,0,H,FIFA World Cup 2022,Education City Stadium,Al Rayyan,Qatar,true,Group stage
+16,2022-11-24,19:00,Portugal,Ghana,3,2,H,FIFA World Cup 2022,Stadium 974,Doha,Qatar,true,Group stage
+17,2022-11-25,16:00,Qatar,Senegal,1,3,A,FIFA World Cup 2022,Al Thumama Stadium,Doha,Qatar,true,Group stage
+18,2022-11-25,19:00,Netherlands,Ecuador,1,1,A,FIFA World Cup 2022,Khalifa International Stadium,Al Rayyan,Qatar,true,Group stage
+19,2022-11-25,13:00,Wales,Iran,0,2,B,FIFA World Cup 2022,Ahmad bin Ali Stadium,Al Rayyan,Qatar,true,Group stage
+20,2022-11-25,22:00,England,United States,0,0,B,FIFA World Cup 2022,Al Bayt Stadium,Al Khor,Qatar,true,Group stage
+21,2022-11-26,16:00,Poland,Saudi Arabia,2,0,C,FIFA World Cup 2022,Education City Stadium,Al Rayyan,Qatar,true,Group stage
+22,2022-11-26,22:00,Argentina,Mexico,2,0,C,FIFA World Cup 2022,Lusail Stadium,Lusail,Qatar,true,Group stage
+23,2022-11-26,13:00,Tunisia,Australia,0,1,D,FIFA World Cup 2022,Al Janoub Stadium,Al Wakrah,Qatar,true,Group stage
+24,2022-11-26,19:00,France,Denmark,2,1,D,FIFA World Cup 2022,Stadium 974,Doha,Qatar,true,Group stage
+25,2022-11-27,13:00,Japan,Costa Rica,0,1,E,FIFA World Cup 2022,Ahmad bin Ali Stadium,Al Rayyan,Qatar,true,Group stage
+26,2022-11-27,22:00,Spain,Germany,1,1,E,FIFA World Cup 2022,Al Bayt Stadium,Al Khor,Qatar,true,Group stage
+27,2022-11-27,16:00,Belgium,Morocco,0,2,F,FIFA World Cup 2022,Al Thumama Stadium,Doha,Qatar,true,Group stage
+28,2022-11-27,19:00,Croatia,Canada,4,1,F,FIFA World Cup 2022,Khalifa International Stadium,Al Rayyan,Qatar,true,Group stage
+29,2022-11-28,13:00,Cameroon,Serbia,3,3,G,FIFA World Cup 2022,Al Janoub Stadium,Al Wakrah,Qatar,true,Group stage
+30,2022-11-28,19:00,Brazil,Switzerland,1,0,G,FIFA World Cup 2022,Stadium 974,Doha,Qatar,true,Group stage
+31,2022-11-28,16:00,South Korea,Ghana,2,3,H,FIFA World Cup 2022,Education City Stadium,Al Rayyan,Qatar,true,Group stage
+32,2022-11-28,22:00,Portugal,Uruguay,2,0,H,FIFA World Cup 2022,Lusail Stadium,Lusail,Qatar,true,Group stage
+33,2022-11-29,18:00,Ecuador,Senegal,1,2,A,FIFA World Cup 2022,Khalifa International Stadium,Al Rayyan,Qatar,true,Group stage
+34,2022-11-29,18:00,Netherlands,Qatar,2,0,A,FIFA World Cup 2022,Al Bayt Stadium,Al Khor,Qatar,true,Group stage
+35,2022-11-29,22:00,Wales,England,0,3,B,FIFA World Cup 2022,Ahmad bin Ali Stadium,Al Rayyan,Qatar,true,Group stage
+36,2022-11-29,22:00,Iran,United States,0,1,B,FIFA World Cup 2022,Al Thumama Stadium,Doha,Qatar,true,Group stage
+37,2022-11-30,22:00,Poland,Argentina,0,2,C,FIFA World Cup 2022,Stadium 974,Doha,Qatar,true,Group stage
+38,2022-11-30,22:00,Saudi Arabia,Mexico,1,2,C,FIFA World Cup 2022,Lusail Stadium,Lusail,Qatar,true,Group stage
+39,2022-11-30,18:00,Australia,Denmark,1,0,D,FIFA World Cup 2022,Al Janoub Stadium,Al Wakrah,Qatar,true,Group stage
+40,2022-11-30,18:00,Tunisia,France,1,0,D,FIFA World Cup 2022,Education City Stadium,Al Rayyan,Qatar,true,Group stage
+41,2022-12-01,22:00,Japan,Spain,2,1,E,FIFA World Cup 2022,Khalifa International Stadium,Al Rayyan,Qatar,true,Group stage
+42,2022-12-01,22:00,Costa Rica,Germany,2,4,E,FIFA World Cup 2022,Al Bayt Stadium,Al Khor,Qatar,true,Group stage
+43,2022-12-01,18:00,Croatia,Belgium,0,0,F,FIFA World Cup 2022,Ahmad bin Ali Stadium,Al Rayyan,Qatar,true,Group stage
+44,2022-12-01,18:00,Canada,Morocco,1,2,F,FIFA World Cup 2022,Al Thumama Stadium,Doha,Qatar,true,Group stage
+45,2022-12-02,22:00,Serbia,Switzerland,2,3,G,FIFA World Cup 2022,Stadium 974,Doha,Qatar,true,Group stage
+46,2022-12-02,22:00,Cameroon,Brazil,1,0,G,FIFA World Cup 2022,Lusail Stadium,Lusail,Qatar,true,Group stage
+47,2022-12-02,18:00,Ghana,Uruguay,0,2,H,FIFA World Cup 2022,Al Janoub Stadium,Al Wakrah,Qatar,true,Group stage
+48,2022-12-02,18:00,South Korea,Portugal,2,1,H,FIFA World Cup 2022,Education City Stadium,Al Rayyan,Qatar,true,Group stage
